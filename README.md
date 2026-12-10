@@ -4,8 +4,8 @@
 
 📍 Braunschweig, Germany
 
-[![LinkedIn](badges/linkedin.svg)](https://www.linkedin.com/in/sudeshna-n-5857b0138)
-[![Email](badges/email.svg)](mailto:sudeshnananda777@gmail.com)
+[![LinkedIn](linkedin.svg)](https://www.linkedin.com/in/sudeshna-n-5857b0138)
+[![Email](email.svg)](mailto:sudeshnananda777@gmail.com)
 
 I'm an M.Eng. student in Business Intelligence and Data Analytics at Hochschule Emden/Leer. Before moving into data and AI, I spent four years managing a railway infrastructure project at Indian Railways, where 12 stations were completed on time.
 
@@ -32,13 +32,13 @@ I'm an M.Eng. student in Business Intelligence and Data Analytics at Hochschule 
 
 ## 🛠️ Skills
 
-![Python](badges/python.svg)
-![SQL](badges/sql.svg)
-![R](badges/r.svg)
-![PyTorch](badges/pytorch.svg)
-![Apache PySpark](badges/apache-pyspark.svg)
-![TensorFlow Lite](badges/tensorflow-lite.svg)
-![MS Project](badges/ms-project.svg)
+![Python](python.svg)
+![SQL](sql.svg)
+![R](r.svg)
+![PyTorch](pytorch.svg)
+![Apache PySpark](apache-pyspark.svg)
+![TensorFlow Lite](tensorflow-lite.svg)
+![MS Project](ms-project.svg)
 
 - **Data & AI:** machine learning, deep learning, time series forecasting, business analytics
 - **Project management:** Scrum, agile methods, scheduling, resource planning, stakeholder coordination
@@ -58,9 +58,9 @@ I'm an M.Eng. student in Business Intelligence and Data Analytics at Hochschule 
 
 ## 📜 Certificates
 
-![Atlassian Agile Project Management Professional Certificate](badges/cert-atlassian.svg)
-![Microsoft Career Essentials in Data Analytics](badges/cert-microsoft.svg)
-![CDAC Machine Learning and AI using Python](badges/cert-cdac.svg)
+![Atlassian Agile Project Management Professional Certificate](cert-atlassian.svg)
+![Microsoft Career Essentials in Data Analytics](cert-microsoft.svg)
+![CDAC Machine Learning and AI using Python](cert-cdac.svg)
 
 ## 🌍 Languages
 
